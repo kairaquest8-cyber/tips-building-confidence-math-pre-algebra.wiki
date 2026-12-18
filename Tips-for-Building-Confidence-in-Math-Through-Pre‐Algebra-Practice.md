@@ -2,7 +2,7 @@ Mathematics becomes easier to understand when students develop a strong foundati
 
 Pre-algebra introduces important skills that prepare students for more advanced mathematics. With consistent **pre-algebra practice**, students can improve their understanding, develop problem-solving abilities, and become more comfortable working with different types of math problems.
 
-1. Start with Basic Mathematical Concepts
+**Start with Basic Mathematical Concepts**
 
 Before moving to advanced topics, students should understand basic mathematical operations such as addition, subtraction, multiplication, and division. These skills are essential for learning pre-algebra.
 
@@ -10,7 +10,7 @@ Students should also review fractions, decimals, negative numbers, and order of 
 
 Instead of rushing through lessons, students should take time to understand how each operation works. Revisiting basic concepts can help reduce confusion when learning new mathematical ideas.
 
-2. Learn One Concept at a Time
+**Learn One Concept at a Time**
 
 Pre-algebra includes several connected topics, but trying to learn everything at once can feel overwhelming. Students can build confidence by focusing on one concept before moving to another.
 
@@ -18,11 +18,12 @@ For example, they can begin with integers, then move to variables, expressions, 
 
 Breaking larger topics into smaller learning steps makes mathematics more manageable. It also gives students an opportunity to recognize their progress as they improve their understanding.
 
-3. Practice Different Types of Math Problems
+**Practice Different Types of Math Problems**
 
 Solving different types of questions helps students understand how mathematical concepts work in different situations. Repeating the same question may improve familiarity, but varied exercises encourage students to think about the problem-solving process.
 
-Students can practice:
+**Students can practice:**
+
 - Adding, subtracting, multiplying, and dividing integers.
 - Identifying variables in mathematical expressions.
 - Simplifying algebraic expressions.
@@ -32,7 +33,7 @@ Students can practice:
 
 Regular practice helps students recognize patterns and understand which methods are useful for solving particular questions.
 
-4. Understand Mistakes Instead of Avoiding Them
+**Understand Mistakes Instead of Avoiding Them**
 
 Making mistakes is a normal part of learning mathematics. When students get an answer wrong, they should review the steps and identify where their understanding needs improvement.
 
@@ -40,7 +41,7 @@ For example, if a student makes an error while solving an equation, reviewing ea
 
 Students should treat mistakes as learning opportunities. Understanding why an answer is incorrect can make it easier to solve similar problems independently in the future.
 
-5. Connect Math Concepts with Everyday Situations
+**Connect Math Concepts with Everyday Situations**
 
 Mathematics becomes more meaningful when students understand how it relates to everyday activities. Practical examples can help explain abstract concepts and make learning more engaging.
 
@@ -48,11 +49,12 @@ For example, percentages can be understood through discounts and price compariso
 
 These examples help students recognize that mathematical concepts are useful beyond classroom exercises.
 
-6. Create a Consistent Practice Routine
+**Create a Consistent Practice Routine**
 
 Confidence in mathematics develops through regular learning rather than occasional study sessions. Students can create a simple routine that gives them enough time to review concepts and solve questions.
 
-A useful routine may include:
+**A useful routine may include:**
+
 - Reviewing a previously learned concept.
 - Studying one new mathematical topic.
 - Solving practice questions.
@@ -61,7 +63,7 @@ A useful routine may include:
 
 Students should focus on understanding rather than completing as many questions as possible. A steady learning routine can help strengthen mathematical skills over time.
 
-7. Build Problem-Solving Skills Gradually
+**Build Problem-Solving Skills Gradually**
 
 Pre-algebra is not only about finding correct answers. It also teaches students how to analyze questions, identify important information, and select appropriate mathematical operations.
 
@@ -77,7 +79,7 @@ Students can explore the planned learning approach through [Pre-Algebra Practice
 
 By emphasizing explanations, examples, guided practice, and problem-solving, KairaQuest aims to help students develop a clearer understanding of mathematical concepts and strengthen their academic foundations.
 
-Conclusion
+**Conclusion**
 
 Building confidence in mathematics requires patience, regular practice, and a willingness to learn from mistakes. By reviewing basic concepts, studying one topic at a time, solving different types of questions, and connecting math with everyday situations, students can gradually improve their mathematical understanding.
 
