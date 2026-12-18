@@ -73,7 +73,7 @@ Starting with simpler questions and gradually attempting more challenging ones c
 
 How KairaQuest Supports Mathematical Learning
 
-[KairaQuest](https://kairaquest.com/)focuses on helping children and students learn, explore, and grow through personalized educational experiences. Its Learning Resources initiative is designed to support structured mathematical learning through topics such as elementary math and pre-algebra.
+[KairaQuest](https://kairaquest.com/) focuses on helping children and students learn, explore, and grow through personalized educational experiences. Its Learning Resources initiative is designed to support structured mathematical learning through topics such as elementary math and pre-algebra.
 
 Students can explore the planned learning approach through [Pre-Algebra Practice and Learning Resources](https://kairaquest.com/learning-resources), covering concepts such as integers, variables, expressions, equations, ratios, and percentages.
 
